@@ -1,0 +1,444 @@
+{
+  "generatedAt": "2026-12-12T11:21:50.321Z",
+  "collectionStartedAt": "2026-12-12T11:15:48.369Z",
+  "burstStartedAt": "2026-12-12T11:19:38.343Z",
+  "burstEndedAt": "2026-12-12T11:21:50.321Z",
+  "counts": {
+    "statePools": 10039,
+    "plannedPools": 4989,
+    "plannedDiscoveredPools": 818,
+    "priorityPools": {
+      "listed": 1355,
+      "addedToState": 0,
+      "planned": 1088,
+      "measured": 480
+    },
+    "requestedPools": 4989,
+    "answeredPools": 4972,
+    "checkedPools": 4974,
+    "measuredPools": 1307,
+    "trackedPools": 1307,
+    "currentPools": 1307,
+    "droppedForCap": 0,
+    "deferredPools": 5050,
+    "plan": {
+      "mode": "lanes",
+      "reason": null,
+      "detail": null,
+      "fellBack": false,
+      "batches": 176,
+      "maxBatches": 220,
+      "ceilingBound": false,
+      "trimmed": {
+        "warm": 0,
+        "cool": 0,
+        "cold": 0
+      },
+      "newOverflow": 0,
+      "hotAndNew": 1721,
+      "geckoCarried": 317,
+      "floor": 1177,
+      "previousPools": 1307,
+      "periodsHours": {
+        "warm": 3,
+        "cool": 6,
+        "cold": 12
+      },
+      "windowFrom": "2026-12-12T08:23:14.601Z",
+      "windowTo": "2026-12-12T11:19:38.326Z",
+      "anchor": "2026-12-12T11:19:38.326Z",
+      "networkGuard": {
+        "minHotPools": 50,
+        "minShare": 0.8,
+        "networks": []
+      }
+    },
+    "lanes": {
+      "hot": {
+        "known": 1721,
+        "scheduled": 1721,
+        "requested": 1721,
+        "answered": 1721,
+        "measured": 1149
+      },
+      "new": {
+        "known": 0,
+        "scheduled": 0,
+        "requested": 0,
+        "answered": 0,
+        "measured": 0
+      },
+      "warm": {
+        "known": 1084,
+        "scheduled": 1066,
+        "requested": 1066,
+        "answered": 1050,
+        "measured": 146
+      },
+      "cool": {
+        "known": 1927,
+        "scheduled": 939,
+        "requested": 939,
+        "answered": 939,
+        "measured": 4
+      },
+      "cold": {
+        "known": 5307,
+        "scheduled": 1263,
+        "requested": 1263,
+        "answered": 1262,
+        "measured": 0
+      }
+    },
+    "projects": 2441,
+    "deployments": 5504,
+    "networks": 9,
+    "discoveredPools": 0,
+    "discoveredHookless": 0,
+    "fallbackRequests": 6,
+    "fallbackMeasured": 138,
+    "frontier": {
+      "coinMarketsListed": 9,
+      "poolsSupplied": 9,
+      "poolsAdded": 6,
+      "poolsReplacingOlderRow": 3,
+      "poolsKeptFromOtherProvider": 0,
+      "poolsLeftOutOnMismatch": 0,
+      "listingRows": 100,
+      "listingTotal": 101,
+      "failure": null
+    },
+    "dexscreener": {
+      "batches": 176,
+      "failedBatches": {
+        "total": 3,
+        "byReason": {
+          "http-400": 3
+        }
+      },
+      "rowsReturned": 1167,
+      "rowsWithoutValue": 4,
+      "rowsRejected": {
+        "total": 0,
+        "byReason": {
+          "identity": 0,
+          "chain": 0,
+          "tokens": 0
+        }
+      },
+      "poolsAsked": 4989,
+      "poolsWithRow": 1167,
+      "retry": {
+        "maxBatches": 8,
+        "burstLimitMs": 150000,
+        "failedFirstPass": 0,
+        "retried": 0,
+        "recovered": 0,
+        "stillFailed": 0,
+        "notRetried": {},
+        "networks": {
+          "recovered": [],
+          "stillFailed": []
+        },
+        "stillFailedBatches": [],
+        "error": null
+      }
+    },
+    "geckoterminal": {
+      "requests": 6,
+      "failures": {
+        "total": 1,
+        "byReason": {
+          "http-404": 1
+        }
+      },
+      "idsAsked": 143,
+      "measured": 138,
+      "measuredByNetwork": {
+        "polygon": 18,
+        "robinhood": 120
+      },
+      "errors": {
+        "total": 0,
+        "last": null
+      },
+      "fallback": {
+        "mode": "tiers",
+        "limit": 6,
+        "split": {
+          "tier0": 4,
+          "sweepReserve": 2
+        },
+        "available": {
+          "carried": 317,
+          "unindexed": 14,
+          "sweep": 8756
+        },
+        "requests": {
+          "tier0": 4,
+          "sweep": 2,
+          "ordered": 0
+        },
+        "idsAsked": {
+          "carried": 120,
+          "unindexed": 0,
+          "sweep": 23,
+          "ordered": 0
+        },
+        "measured": {
+          "carried": 120,
+          "unindexed": 0,
+          "sweep": 18,
+          "ordered": 0
+        },
+        "networks": {
+          "blast": {
+            "requests": 1,
+            "ids": 5,
+            "measured": 0
+          },
+          "polygon": {
+            "requests": 1,
+            "ids": 18,
+            "measured": 18
+          },
+          "robinhood": {
+            "requests": 4,
+            "ids": 120,
+            "measured": 120
+          }
+        },
+        "pricedLastTime": {
+          "known": 1005,
+          "measuredNow": 138
+        },
+        "bookmarksMoved": [
+          "polygon"
+        ]
+      }
+    },
+    "providers": {
+      "dexscreener": {
+        "requests": 176,
+        "succeeded": 173,
+        "failed": 3,
+        "lastStatus": 200,
+        "firstRequestAt": "2026-12-12T11:19:38.346Z",
+        "lastRequestAt": "2026-12-12T11:20:48.389Z",
+        "stopped": null
+      },
+      "geckoterminal": {
+        "requests": 36,
+        "succeeded": 33,
+        "failed": 3,
+        "lastStatus": 200,
+        "firstRequestAt": "2026-12-12T11:15:49.765Z",
+        "lastRequestAt": "2026-12-12T11:25:36.769Z",
+        "stopped": null
+      },
+      "v4xyz": {
+        "requests": 1,
+        "succeeded": 0,
+        "failed": 1,
+        "lastStatus": 403,
+        "firstRequestAt": "2026-12-12T11:15:49.764Z",
+        "lastRequestAt": "2026-12-12T11:15:49.764Z",
+        "stopped": {
+          "reason": "forbidden (HTTP 403)",
+          "at": "2026-12-12T11:15:49.906Z",
+          "status": 403,
+          "retryAfterMs": null
+        }
+      },
+      "registry": {
+        "requests": 2,
+        "succeeded": 2,
+        "failed": 0,
+        "lastStatus": 200,
+        "firstRequestAt": "2026-12-12T11:15:48.485Z",
+        "lastRequestAt": "2026-12-12T11:15:49.485Z",
+        "stopped": null
+      },
+      "frontier": {
+        "requests": 3,
+        "succeeded": 3,
+        "failed": 0,
+        "lastStatus": 200,
+        "firstRequestAt": "2026-12-12T11:15:49.627Z",
+        "lastRequestAt": "2026-12-12T11:21:50.059Z",
+        "stopped": null
+      },
+      "goldsky": {
+        "requests": 1,
+        "succeeded": 1,
+        "failed": 0,
+        "lastStatus": 200,
+        "firstRequestAt": "2026-12-12T11:21:50.091Z",
+        "lastRequestAt": "2026-12-12T11:21:50.091Z",
+        "stopped": null
+      }
+    },
+    "unsupportedNetworks": [
+      "tempo",
+      "xlayer",
+      "zora"
+    ],
+    "downNetworks": [],
+    "rateLimitWaits": {
+      "geckoterminal": {
+        "times": 1,
+        "waitedMs": 23969
+      }
+    },
+    "requests": {
+      "total": 219,
+      "dexscreener": 176,
+      "geckoterminal": 36,
+      "v4xyz": 1,
+      "registry": 2,
+      "frontier": 3,
+      "goldsky": 1
+    },
+    "discovery": {
+      "page": 1,
+      "geckoPages": 19,
+      "geckoCandidates": 132,
+      "geckoPageFailures": 1,
+      "geckoPageFailureReasons": {
+        "http-404": 1
+      },
+      "indexerLists": 0,
+      "indexerListed": 0,
+      "indexerListFailures": 1,
+      "resolveBudget": 40,
+      "resolvesTried": 0,
+      "resolvedHooked": 0,
+      "resolvedHookless": 0,
+      "unresolved": 0,
+      "cutShort": false
+    },
+    "cursors": {
+      "families": 1,
+      "refused": null
+    },
+    "daily": {
+      "selected": 51,
+      "due": 9,
+      "requested": 10,
+      "read": 6,
+      "noData": 3,
+      "missing": 0,
+      "unreadable": 0,
+      "failed": 0,
+      "revisedDays": 2,
+      "through": "2026-12-11",
+      "published": 41,
+      "covered": 45,
+      "readyShare": 1,
+      "stopped": null,
+      "skipped": null,
+      "note": null
+    }
+  },
+  "sources": [
+    {
+      "id": "registry",
+      "name": "Uniswap hook registry",
+      "url": "https://github.com/Uniswap/hooklist",
+      "status": "live",
+      "updatedAt": "2026-12-12T11:15:48.000Z",
+      "note": "Fetched at the start of this snapshot run from https://raw.githubusercontent.com/Uniswap/hooklist/main/hooklist.json.",
+      "requests": 2
+    },
+    {
+      "id": "chains",
+      "name": "Uniswap chain registry",
+      "url": "https://github.com/Uniswap/hooklist",
+      "status": "live",
+      "updatedAt": "2026-12-12T11:15:49.000Z",
+      "note": "Fetched at the start of this snapshot run from https://raw.githubusercontent.com/Uniswap/hooklist/main/chains.json."
+    },
+    {
+      "id": "frontier-chains",
+      "name": "Frontier deployment configuration",
+      "url": "https://api.frontier.fun/chains",
+      "status": "live",
+      "updatedAt": "2026-12-12T11:15:49.000Z",
+      "note": "Fetched at the start of this snapshot run from https://api.frontier.fun/chains.",
+      "requests": 1
+    },
+    {
+      "id": "dexscreener",
+      "name": "DEX Screener",
+      "url": "https://dexscreener.com",
+      "status": "live",
+      "updatedAt": "2026-12-12T11:20:38.000Z",
+      "note": "Exact-pool lookups in batches of up to 30: 176 requests between 2026-12-12 11:19:38 UTC and 2026-12-12 11:20:48 UTC. 1,160 pools returned a matching Uniswap v4 row with a liquidity or volume figure; pools it did not return, or returned without one, are unresolved, not zero. This snapshot asked about 4,989 of the 10,039 pools the collector knows: the pools that answered in the last 72 hours and the pools first seen in the last 72 hours every time, the others in turn (answered 72 hours to 7 days ago: every 3 hours; answered longer ago: every 6 hours; never answered: every 12 hours). The 317 pools GeckoTerminal priced that answered in the last 72 hours are asked about here every 3 hours, and GeckoTerminal is asked about the ones not priced here first in each run, as many as its requests allow. A pool that was not asked is unchecked in this snapshot, not zero. Does not index: Tempo, X Layer, Zora.",
+      "requests": 176
+    },
+    {
+      "id": "geckoterminal",
+      "name": "GeckoTerminal",
+      "url": "https://www.geckoterminal.com",
+      "status": "live",
+      "updatedAt": "2026-12-12T11:21:49.000Z",
+      "note": "Top-pool pages for discovery (pages read: 19) and a small exact-pool fallback (pools measured: 138): 26 requests between 2026-12-12 11:15:49 UTC and 2026-12-12 11:21:48 UTC. Data provided by GeckoTerminal.",
+      "requests": 26
+    },
+    {
+      "id": "v4xyz",
+      "name": "v4.xyz indexer",
+      "url": "https://www.v4.xyz",
+      "status": "unavailable",
+      "updatedAt": "2026-12-12T11:15:49.764Z",
+      "note": "Pool identity only (which hook, which two currencies) for newly discovered pools: 1 request between 2026-12-12 11:15:49 UTC and 2026-12-12 11:15:49 UTC. Network lists read: 0, hooked pools listed: 0, exact lookups: 0. It supplies no amounts. The LP fee printed at the end of a pool name is read only to recognise hooks that set fees dynamically. Stopped for this run: forbidden (HTTP 403).",
+      "requests": 1
+    },
+    {
+      "id": "frontier-coins",
+      "name": "Frontier · pooled coin markets",
+      "url": "https://api.frontier.fun/coinsPage?limit=100",
+      "status": "live",
+      "updatedAt": "2026-12-12T11:21:49.000Z",
+      "note": "Only isLPd=true markets are included. Curve-only coins are excluded. At most the first 100 coin rows. Fetched successfully from the published source. 9 pooled coin markets listed; Frontier's figures are used for 9 pools of this snapshot (a pool that another provider measured more recently keeps that measurement).",
+      "requests": 1
+    },
+    {
+      "id": "frontier-stats",
+      "name": "Frontier · ETH/USD conversion",
+      "url": "https://api.frontier.fun/coinsStats",
+      "status": "live",
+      "updatedAt": "2026-12-12T11:21:47.090Z",
+      "note": "AMM native-ETH amounts are converted using the current ETH/USD snapshot, not historical execution prices. Curve volume is never counted as v4 volume. Fetched successfully from the published source.",
+      "requests": 1
+    },
+    {
+      "id": "frontier-amm-index",
+      "name": "Goldsky · Frontier AMM index",
+      "url": "https://api.goldsky.com/api/public/project_cmhfvhwp1000mqkp2g91h5ej1/subgraphs/frontier-ammv4-robinhood/prod/gn",
+      "status": "live",
+      "updatedAt": "2026-12-12T11:21:49.000Z",
+      "note": "Pool hooks, core reserves and native-ETH swap amounts. USD fields in this index have no price feed and are not used. Reserve valuation excludes hook-held assets. Fetched successfully from the published source.",
+      "requests": 1
+    },
+    {
+      "id": "geckoterminal-daily",
+      "name": "GeckoTerminal daily volume",
+      "url": "https://www.geckoterminal.com",
+      "status": "live",
+      "updatedAt": "2026-12-12T11:25:37.000Z",
+      "note": "Complete UTC days up to 11 Dec 2026 for 41 of the largest pools, read 12 Dec 07:40 to 12 Dec 11:25 UTC. Other pools are not covered; a pool with no daily data is unavailable, not zero.",
+      "requests": 10
+    },
+    {
+      "id": "census",
+      "name": "Pool census",
+      "url": "https://developers.uniswap.org/docs/protocols/v4/deployments",
+      "status": "cached",
+      "updatedAt": "2026-10-27T21:08:49.927Z",
+      "note": "Hook Radar's index of PoolManager events, exported 2026-10-27 21:10:10 UTC. Shown as it stood on 2026-10-27 21:08:49 UTC; this edition does not refresh it. For hooks outside the Uniswap hooklist, whether a hook sets LP fees dynamically comes from this index at that date."
+    }
+  ],
+  "collectorVersion": "1.0.0",
+  "previousGeneratedAt": "2026-12-12T08:29:14.601Z"
+}
